@@ -9,8 +9,8 @@ deterministic: the same bytes on every run.
 
 import os
 
-# One word for the Wi-Fi: theoretical — it exists in theory only.
-TEXT = "Theoretical"
+# One word for the Wi-Fi: "Connecting", cut off mid-word — the connection died saying it.
+TEXT = "Connectin—"
 
 
 def main() -> None:
